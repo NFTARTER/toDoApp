@@ -28,7 +28,7 @@ body {background-color: rgba(0,0,0,0.15);}
 #wrap header nav .all_menu {}
 #wrap header nav .all_menu img {}
 #wrap .tab_menu {
-    margin: 10px 0;
+    margin-top: 10px;
     border-bottom: 1px solid #ddd;
 }
 #wrap .tab_menu a{
@@ -78,9 +78,13 @@ body {background-color: rgba(0,0,0,0.15);}
     line-height: 46px;
     border-bottom: 1px solid #d1d1d1;
 }
+#wrap .tab_contents .contents4 {
+    line-height: 46px;
+    border-bottom: 1px solid #d1d1d1;
+}
 #wrap #write_fab {
-    position: absolute; /* fix는 무조건 바디 기준으로 */
-    right: 350px; bottom: 100px;
+    position: fixed; /* fix는 무조건 바디 기준으로 */
+    right: 110px; bottom: 100px;
 }
 #wrap #write_fab:hover img {filter: grayscale(100%) invert(1);}
 #wrap #write_fab img {}
